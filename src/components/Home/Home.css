@@ -1,0 +1,44 @@
+.home {
+  background: #f1f9ff;
+  padding: 100px 0;
+  text-align: center;
+  border: 1px solid blue;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.home-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+.home-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+.btn {
+  background: #0077b6;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #023e8a;
+}
+
+.big-image{
+  margin-top: 30px;
+  background: url('https://i.pinimg.com/1200x/45/13/f6/4513f6e997a8e6e5a87412953bea74e3.jpg') no-repeat;
+  height: 680px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
